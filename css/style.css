@@ -6,11 +6,16 @@
 
 .goal-number {
 	font-family: "Bebas Neue", sans-serif;
-	font-size: 200px;
+	font-size: 320px;
 	line-height: 1;
 	color: #2A7C13;
 	margin-right: 40px;
 	text-transform: uppercase;
+}
+
+.goal-flex {
+	display: flex;
+	gap: 40 px;
 }
 
 @media (max-widht: 768px) {
@@ -79,7 +84,7 @@ body {
 
 /* Zakaria – Footer */
 .site-footer {
-  background-color: #1A1A1A;
+  background-color: #2A7C13;
   color: white;
   text-align: center;
   padding: 30px;
