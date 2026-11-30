@@ -14,3 +14,4 @@ function addHoverText(button, hoverText, normalText) {
 }
 addHoverText(document.getElementById("supportBtn"), "We're here to help", "Get Support");
 addHoverText(document.getElementById("takeActionBtn"), "Start Today", "Take Action");
+addHoverText(document.getElementById("whyBtn"), "Why?", "Why It Matters");
