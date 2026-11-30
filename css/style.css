@@ -4,36 +4,41 @@
 	padding: 100px 0;
 }
 
-.goal-number {
-	font-family: "Bebas Neue", sans-serif;
-	font-size: 320px;
-	line-height: 1;
-	color: #2A7C13;
-	margin-right: 40px;
-	text-transform: uppercase;
-}
-
 .goal-flex {
 	display: flex;
 	gap: 40 px;
 }
 
-@media (max-widht: 768px) {
-	.goal-number {font-size: 120px; }
-	.goal-title {font-size: 56px; }
-}
-
-.goal-subtitle {
-	font-size: 20px;
-	font-weight: bold;
-	max-width: 450px;
-	margin-top: 20px;
+.goal-number {
+	font-family: "Bebas Neue", sans-serif;
+	font-size: 320px;
+	line-height: 1;
+	color: #2A7C13;
+	
 }
 
 .goal-title {
-	font-family: "Bebas Neue", sans-serif;
-	font-size: 100px;
-	line-height: 1;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 100px;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.goal-subtitle {
+  font-size: 20px;
+  font-weight: bold;
+  max-width: 450px;
+  margin-top: 20px;
+}
+
+.col-md-6 {
+	display: flex;
+}
+
+@media (max-width: 768px) {
+	.goal-number {font-size: 120px; }
+	.goal-title {font-size: 56px; }
+	.goal-flex   { flex-direction: column; text-align: center; gap: 10px; }
 }
 
 body {
@@ -48,7 +53,8 @@ body {
 
 /* Accent colour for the current page link */
 .main-nav .nav-link.active {
-  color: #ECECEC;
+  color: #FFD700;   /* gold */
+  font-weight: bold;
 }
 
 /* Zakaria – Hero image with text on top */
