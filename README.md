@@ -1,2 +1,2 @@
-# SDG 3 Iron Habits
+# Sustainability Development Goals 3
 
