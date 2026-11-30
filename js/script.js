@@ -2,18 +2,15 @@
 
 
 //Home 
-
-
- 
-const supportBtn=document.getElementById("supportBtn");
-
-if (supportBtn) {
-	supportBtn.addEventListener("mouseover", function () {
-		supportBtn.textContent="We're here to help "
-		//page button mouse over
-	});
-	supportBtn.addEventListener("mouseout", function () {
-		supportBtn.textContent="Get support"
-		//page button mouse out
-	});
+function addHoverText(button, hoverText, normalText) {
+	if (button) {
+		button.addEventListener("mouseover", function () {
+			button.textContent=hoverText;
+		});
+		button.addEventListener("mouseout", function () {
+			button.textContent=normalText;
+		});
+	}
 }
+addHoverText(document.getElementById("supportBtn"), "We're here to help", "Get Support");
+addHoverText(document.getElementById("takeActionBtn"), "Start Today", "Take Action");
