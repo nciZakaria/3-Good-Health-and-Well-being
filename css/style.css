@@ -1,22 +1,66 @@
+/* ==========================================================
+   Good Health and Well-being (SDG 3) – shared stylesheet
+   Each section is marked with the name of the person who wrote it.
+   ========================================================== */
+
+
+/* ----------------------------------------------------------
+   1. General layout
+   Author: Zakaria Dichouri
+   Keeps the footer at the bottom of the screen on short pages.
+   ---------------------------------------------------------- */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+
+/* ----------------------------------------------------------
+   2. Navbar
+   Author: Zakaria Dichouri
+   ---------------------------------------------------------- */
+
+/* Navbar background colour (dark SDG 3 green) */
+.main-nav {
+  background-color: #2A7C13;
+}
+
+/* Highlight the link of the page you are on */
+.main-nav .nav-link.active {
+  color: #FFD700;   /* gold */
+  font-weight: bold;
+}
+
+
+/* ----------------------------------------------------------
+   3. Home page – SDG 3 hero (big number + title)
+   Author: Zakaria Dichouri
+   ---------------------------------------------------------- */
+
+/* Green band at the top of the Home page */
 .goal-hero {
-	background-color: #4C9F38;
-	color: white;
-	padding: 100px 0;
+  background-color: #4C9F38;   /* official SDG 3 green */
+  color: white;
+  padding: 100px 0;
 }
 
+/* Flexbox: puts the big "3" next to the title and centres them vertically */
 .goal-flex {
-	display: flex;
-	gap: 40 px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
 }
 
+/* The big "3" */
 .goal-number {
-	font-family: "Bebas Neue", sans-serif;
-	font-size: 320px;
-	line-height: 1;
-	color: #2A7C13;
-	
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 320px;
+  line-height: 1;      /* removes extra space above and below the number */
+  color: #1B4D1E;      /* dark green so it stands out on the light green */
 }
 
+/* "Good Health and Well-being" title */
 .goal-title {
   font-family: "Bebas Neue", sans-serif;
   font-size: 100px;
@@ -24,59 +68,21 @@
   text-transform: uppercase;
 }
 
+/* The SDG 3 quote under the title */
 .goal-subtitle {
   font-size: 20px;
   font-weight: bold;
-  max-width: 450px;
+  max-width: 450px;    /* stops the line from getting too long */
   margin-top: 20px;
 }
 
-@media (max-width: 768px) {
-	.goal-number {font-size: 120px; }
-	.goal-title {font-size: 56px; }
-	.goal-flex   { flex-direction: column; text-align: center; gap: 10px; }
-}
 
-body {
-  display: flex;
-  flex-direction: column;
-  min-height: 100vh;
-}
-/* Navan bootsrap*/
-.main-nav {
-  background-color: #2A7C13;
-}
+/* ----------------------------------------------------------
+   4. Home page – content rows
+   Author: Zakaria Dichouri
+   ---------------------------------------------------------- */
 
-/* Accent colour for the current page link */
-.main-nav .nav-link.active {
-  color: #FFD700;   /* gold */
-  font-weight: bold;
-}
-
-/* Zakaria – Hero image with text on top */
-.hero {
-  position: relative;
-}
-
-.hero-img {
-  width: 100%;
-  height: 650px;
-  object-fit: cover;
-  display: block;
-  filter: brightness(60%);
-}
-
-.hero-text {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  color: white;
-  text-align: center;
-  width: 90%;
-}
-
-/* Zakaria – Row images (same size, rounded corners) */
+/* All row images the same size, cropped neatly, with rounded corners */
 .row-img {
   width: 100%;
   height: 300px;
@@ -84,11 +90,54 @@ body {
   border-radius: 12px;
 }
 
-/* Zakaria – Footer */
+
+/* ----------------------------------------------------------
+   5. Image hero with text on top (used on Take Action)
+   Author: Zakaria Dichouri
+   Delete this section if no page uses class="hero" any more.
+   ---------------------------------------------------------- */
+.hero {
+  position: relative;  /* the text is positioned inside this box */
+}
+
+.hero-img {
+  width: 100%;
+  height: 650px;
+  object-fit: cover;
+  display: block;
+  filter: brightness(60%);   /* darkens the photo so white text is readable */
+}
+
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);   /* centres the text exactly */
+  color: white;
+  text-align: center;
+  width: 90%;
+}
+
+
+/* ----------------------------------------------------------
+   6. Footer
+   Author: Zakaria Dichouri
+   ---------------------------------------------------------- */
 .site-footer {
   background-color: #2A7C13;
   color: white;
   text-align: center;
   padding: 30px;
-  margin-top: auto;
+  margin-top: auto;    /* pushes the footer to the bottom of the page */
 }
+
+
+/* ----------------------------------------------------------
+   7. Mobile (screens 768px wide or smaller)
+   Author: Zakaria Dichouri
+   Kept at the end so these rules override the ones above.
+   ---------------------------------------------------------- */
+@media (max-width: 768px) {
+  .goal-number { font-size: 120px; }
+  .goal-title  { font-size: 56px; }
+  .goal-flex   { flex-direction: column; text-align: center; gap: 10px; }
