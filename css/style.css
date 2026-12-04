@@ -140,4 +140,69 @@ body {
 @media (max-width: 768px) {
   .goal-number { font-size: 120px; }
   .goal-title  { font-size: 56px; }
-  .goal-flex   { flex-direction: column; text-align: center; gap: 10px; }
+  .goal-flex   { flex-direction: column; text-align: center; gap: 10px; 
+  }
+ 
+/* 
+	Guide layout 
+    Author: Oluwashinayomi Ola
+*/
+
+.guide-intro {
+  margin-bottom: 35px;
+}
+
+.guide-intro h1 {
+  color: #245c29;
+}
+
+.guide-topic {
+  background-color: #f0f7ed;
+  padding: 24px 12px;
+  margin-bottom: 30px;
+  border-radius: 10px;
+}
+
+.guide-topic h2 {
+  color: #245c29;
+  margin-bottom: 15px;
+}
+
+.guide-topic p,
+.guide-topic li {
+  line-height: 1.7;
+}
+
+.guide-placeholder{
+  min-height: 240px;
+  background-color: #dcebd5;
+  border: 2px dashed #52764a;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+  margin: 15px 0;
+}
+
+.guide-sources {
+  margin-top: 35px;
+  margin-bottom: 25px;
+}
+
+.guide-sources h2 {
+  color: #245c29;
+}
+  
+
+.guide-image {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin: 15px 0;
+}
+
+
+ 
