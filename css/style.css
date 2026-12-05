@@ -140,8 +140,8 @@ body {
 @media (max-width: 768px) {
   .goal-number { font-size: 120px; }
   .goal-title  { font-size: 56px; }
-  .goal-flex   { flex-direction: column; text-align: center; gap: 10px; 
-  }
+  .goal-flex   { flex-direction: column; text-align: center; gap: 10px;}
+}
  
 /* 
 	Guide layout 

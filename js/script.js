@@ -14,8 +14,8 @@ function addHoverText(button, hoverText, normalText) {
 }
 addHoverText(document.getElementById("supportBtn"), "We're here to help", "Get Support");
 addHoverText(document.getElementById("takeActionBtn"), "Start Today", "Take Action");
-addHoverText(document.getElementById("whyBtn"), "Start Today", "Why It Matters");
-addHoverText(document.getElementById("guideBtn"), "Start Today", "Guide");
+addHoverText(document.getElementById("whyBtn"), "Find out why", "Why It Matters");
+addHoverText(document.getElementById("guideBtn"), "Get healthy tips", "Guide");
 
 // Zakaria – Take Action: update checklist progress
 const checkboxes = document.querySelectorAll(".action-check");
