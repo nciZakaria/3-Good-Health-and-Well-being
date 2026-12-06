@@ -40,7 +40,7 @@ body {
 
 /* Green band at the top of the Home page */
 .goal-hero {
-  background-color: #4C9F38;   /* official SDG 3 green */
+  background-color: #2A7C13;   /* official SDG 3 green */
   color: white;
   padding: 100px 0;
 }
@@ -57,7 +57,7 @@ body {
   font-family: "Bebas Neue", sans-serif;
   font-size: 320px;
   line-height: 1;      /* removes extra space above and below the number */
-  color: #1B4D1E;      /* dark green so it stands out on the light green */
+  color:  #A8E6A1;      /* dark green so it stands out on the light green */
 }
 
 /* "Good Health and Well-being" title */
